@@ -1,0 +1,1 @@
+Add Hosting Info Footer
